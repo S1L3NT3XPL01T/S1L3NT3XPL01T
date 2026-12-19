@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="./assets/profile-banner.png" width="100%" alt="S1L3NT3XPL01T Banner">
+<img src="img.png" width="30%" height="30%" alt="S1L3NT3XPL01T Banner">
 
 <br>
 
