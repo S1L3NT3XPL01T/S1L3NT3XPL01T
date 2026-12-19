@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="img.png" width="30%" height="30%" alt="S1L3NT3XPL01T Banner">
+<img src="img.jpg" width="100%" height="300px" alt="S1L3NT3XPL01T Banner">
 
 <br>
 
