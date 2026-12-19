@@ -1,48 +1,115 @@
-<img src="Banner"></img>
-<h3 align="center">A Back-end developer and Hack-Tools maker</h3>
+<!--
+    S1L3NT3XPL01T
+    Cyber Identity / GitHub Profile
+-->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=S1L3NT3XPL01T&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=S1L3NT3XPL01T&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"/>
-</div>
+
+<img src="./assets/profile-banner.png" width="100%" alt="S1L3NT3XPL01T Banner">
 
 <br>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=S1L3NT3XPL01T&label=Profile%20views&color=0e75b6&style=flat" alt="S1L3NT3XPL01T" /> </p>
 
-###
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=STAY+SILENT.+THINK+DEEP.;BUILD.+BREAK.+UNDERSTAND.;KNOWLEDGE+IS+POWER." alt="Typing SVG">
 
-- 🌱 I’m currently learning **web security**
-
-- 💬 Ask me about **Python, security**
-###
-
-<h3 align="left">Languages and Tools:</h3>
-
-###
-<div align="left">
-<img align="right" height="160" src="ComputerGif.webp" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="50" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
 </div>
 
-###
+---
 
-<h3 align="left">Connect with me:</h3>
+## `01 // SYSTEM INFORMATION`
 
-###
-<div align="left">
-  <a href="https://t.me/S1L3NT_3XPL01T" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=flat" height="35" alt="telegram logo"  />
-  </a>
+```text
+        .---.
+       |     |       USER      : S1L3NT3XPL01T
+       |     |       HOST      : S1L3NT3XPL01T
+    ___|_____|___    OS        : Ubuntu / Linux
+   /  _________  \   SHELL     : Fish
+  /  /         \  \  EDITOR    : VS Code / PyCharm / Vim
+ |  |  LINUX    |  | ROLE      : Developer
+ |  |___________|  | FOCUS     : Python / Cybersecurity
+  \_______________/  STATUS    : Learning & Building
+```
+
+## `02 // WHOAMI`
+
+```bash
+$ whoami
+S1L3NT3XPL01T
+
+$ cat about.txt
+```
+
+I'm a developer passionate about programming, Linux systems, and cybersecurity.
+
+I enjoy exploring technology, building useful applications, automating workflows, and understanding systems from the inside out.
+
+Currently focused on Python development, Linux, and cybersecurity.
+
+```bash
+$ echo "Never stop learning."
+Never stop learning.
+```
+
+## `03 // TECH STACK`
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
+
+### Frameworks & Tools
+
+<img src="https://skillicons.dev/icons?i=django,git,github,linux,bash,vscode,pycharm,docker&theme=dark" />
+
 </div>
 
-###
+## `04 // CURRENT INTERESTS`
+
+```text
+[01] Python Development
+[02] Linux & System Administration
+[03] Cybersecurity & Ethical Hacking
+[04] Backend Development
+[05] Automation & Scripting
+[06] Open Source Development
+```
+
+## `05 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=S1L3NT3XPL01T&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF3333&icon_color=FF3333&text_color=AAAAAA" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S1L3NT3XPL01T&layout=compact&hide_border=true&bg_color=00000000&title_color=FF3333&text_color=AAAAAA" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=S1L3NT3XPL01T&hide_border=true&background=00000000&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=AAAAAA&dates=777777" />
+
+</div>
+
+## `06 // CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/S1L3NT3XPL01T">
+<img src="https://img.shields.io/badge/GitHub-S1L3NT3XPL01T-111111?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+[ SYSTEM ONLINE ]
+[ IDENTITY : S1L3NT3XPL01T ]
+[ ACCESS   : AUTHORIZED ]
+
+STAY SILENT.
+THINK DEEP.
+EXPLOIT SMART.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:300000,100:000000&height=3&section=footer" width="100%">
+
+</div>
